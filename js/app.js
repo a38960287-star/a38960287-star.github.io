@@ -350,3 +350,5 @@ const shb=$("#shareSite");if(shb)shb.onclick=async()=>{const u="https://a3896028
 (function(){const b=$("#toTop");if(b===DUM)return;addEventListener("scroll",()=>b.classList.toggle("on",scrollY>600),{passive:true});b.onclick=()=>scrollTo({top:0,behavior:"smooth"})})();
 route();
 })();
+
+;(()=>{if("serviceWorker"in navigator)addEventListener("load",()=>navigator.serviceWorker.register("/sw.js").catch(()=>{}));let dp;addEventListener("beforeinstallprompt",e=>{e.preventDefault();dp=e;addEventListener("pointerdown",()=>{if(!dp||document.getElementById("qhInstall"))return;const b=document.createElement("button");b.id="qhInstall";b.className="btn";b.textContent="أضف إلى الشاشة الرئيسية";b.style.cssText="position:fixed;bottom:16px;inset-inline-start:16px;z-index:60";b.onclick=async()=>{dp.prompt();await dp.userChoice;b.remove();dp=null};document.body.appendChild(b)},{once:true})})})();
