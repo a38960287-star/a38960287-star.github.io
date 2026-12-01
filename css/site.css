@@ -27,7 +27,7 @@ nav.main a:hover{color:var(--gold)}nav.main a.on{background:rgba(212,175,55,.2);
 .orn::before,.orn::after{position:absolute;font-size:3.4rem;line-height:1;color:var(--gold);opacity:.22;pointer-events:none}
 .orn::before{content:"❧";top:6px;inset-inline-start:14px}.orn::after{content:"☙";bottom:6px;inset-inline-end:14px}
 /* hero */
-.hero{background:linear-gradient(270deg,rgba(4,22,16,.92) 0%,rgba(4,22,16,.6) 55%,rgba(4,22,16,.4) 100%),url(/assets/img/hero-mosque.jpg) center/cover no-repeat,#0a2e22;padding:54px 0 78px;color:#f4eed9}
+.hero{background:linear-gradient(270deg,rgba(4,22,16,.92) 0%,rgba(4,22,16,.6) 55%,rgba(4,22,16,.4) 100%),url(/assets/img/hero-mosque.webp) center/cover no-repeat,#0a2e22;padding:54px 0 78px;color:#f4eed9}
 .hero .in{display:grid;grid-template-columns:1.25fr .9fr;gap:28px;align-items:center}
 .hpanel{background:rgba(4,26,19,.74);border:1px solid rgba(212,175,55,.4);border-radius:22px;padding:28px;backdrop-filter:blur(4px);box-shadow:var(--sh)}
 .vframe{position:relative;border:2px solid #d4af37;outline:1px solid rgba(212,175,55,.5);outline-offset:5px;border-radius:14px;padding:18px 22px;text-align:center;margin:6px 6px 18px}
@@ -99,7 +99,7 @@ nav.main a:hover{color:var(--gold)}nav.main a.on{background:rgba(212,175,55,.2);
 .ploc{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:center;margin-bottom:6px}.ploc form{display:flex;gap:8px;flex-wrap:wrap}
 .ploc input{padding:8px 16px;border-radius:999px;border:1px solid var(--bd);background:rgba(255,255,255,.06);color:var(--tx);font:inherit;min-width:260px;max-width:100%}[data-theme=light] .ploc input{background:#fff}
 .pl{display:flex;gap:6px;align-items:center;color:var(--gold);font-weight:700}
-.pnext{margin:22px 0;border-radius:22px;padding:34px 20px;text-align:center;color:#f4eed9;border:1px solid var(--bd);background:linear-gradient(rgba(4,22,16,.78),rgba(4,22,16,.86)),url(/assets/img/prayer-mosque.jpg) center/cover no-repeat,#0c3a2c}
+.pnext{margin:22px 0;border-radius:22px;padding:34px 20px;text-align:center;color:#f4eed9;border:1px solid var(--bd);background:linear-gradient(rgba(4,22,16,.78),rgba(4,22,16,.86)),url(/assets/img/prayer-mosque.webp) center/cover no-repeat,#0c3a2c}
 .pnext small{color:#cfe0d6}.pnext h2{margin:2px 0;font:700 clamp(2.4rem,7vw,3.8rem)/1.3 Amiri,serif;color:#e6c453}.pnext .cd{font:700 1.7rem Cairo;letter-spacing:.06em;direction:ltr;display:inline-block}
 .pgrid{display:grid;grid-template-columns:repeat(6,1fr);gap:12px}
 .pc{background:var(--dark);color:var(--on);border:1px solid var(--bd);border-radius:16px;padding:16px 8px;text-align:center}
@@ -186,7 +186,7 @@ nav.main a:hover::after,nav.main a.on::after{transform:scaleX(1)}
 .st::before,.st::after{height:3px;border-radius:3px}
 /* الغلاف */
 .hero{position:relative;isolation:isolate;padding:70px 0 96px}
-.hero::before{content:"";position:absolute;inset:-4%;z-index:-1;background:url(/assets/img/hero-mosque.jpg) center/cover no-repeat;animation:kb 28s ease-in-out infinite alternate}
+.hero::before{content:"";position:absolute;inset:-4%;z-index:-1;background:url(/assets/img/hero-mosque.webp) center/cover no-repeat;animation:kb 28s ease-in-out infinite alternate}
 .hero{background:linear-gradient(270deg,rgba(4,22,16,.92) 0%,rgba(4,22,16,.6) 55%,rgba(4,22,16,.4) 100%),#0a2e22}
 @keyframes kb{from{transform:scale(1)}to{transform:scale(1.09) translate(-1.5%,1%)}}
 .hero::after{content:"";position:absolute;inset-inline:0;bottom:0;height:90px;background:linear-gradient(transparent,var(--bg));z-index:-1;opacity:.55}
@@ -259,3 +259,6 @@ nav.main a:hover::after,nav.main a.on::after{transform:scaleX(1)}
 @media(prefers-reduced-motion:reduce){.hero::before,.hpanel,.dcard,.band h1,.band p,.hero .tag,.hero .cta{animation:none!important}.rv{opacity:1;transform:none}}
 .hero,.band{overflow:hidden}html,body{overflow-x:clip}
 @media(max-width:620px){.sbox{flex:0 0 auto}}
+/* perf: shorter entrance animations so LCP paints sooner */
+.hpanel,.dcard,.band p,.hero .tag,.hero .cta{animation-duration:.45s!important;animation-delay:0s!important}
+.hero::before{will-change:transform}
