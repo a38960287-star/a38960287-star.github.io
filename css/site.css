@@ -151,6 +151,11 @@ nav.main a:hover{color:var(--gold)}nav.main a.on{background:rgba(212,175,55,.2);
 .form .opt{font-weight:400;color:#6b5f43;font-size:.85rem}
 .shr{background:none;border:1px solid var(--bd);color:var(--gold);border-radius:999px;padding:4px 14px;font:inherit;cursor:pointer;margin-inline-start:10px}
 
+@font-face{font-family:Amiri;font-style:normal;font-weight:400;font-display:swap;src:url(/fonts/amiri-400.woff2) format('woff2')}
+@font-face{font-family:Amiri;font-style:normal;font-weight:700;font-display:swap;src:url(/fonts/amiri-700.woff2) format('woff2')}
+@font-face{font-family:Cairo;font-style:normal;font-weight:400;font-display:swap;src:url(/fonts/cairo-400.woff2) format('woff2')}
+@font-face{font-family:Cairo;font-style:normal;font-weight:600;font-display:swap;src:url(/fonts/cairo-600.woff2) format('woff2')}
+@font-face{font-family:Cairo;font-style:normal;font-weight:700;font-display:swap;src:url(/fonts/cairo-700.woff2) format('woff2')}
 /* ===== تحسينات التصميم (الإصدار متعدد الصفحات) ===== */
 ::selection{background:var(--gold);color:#1b1505}
 html{scrollbar-color:var(--gold2) var(--bg);scrollbar-width:thin}
